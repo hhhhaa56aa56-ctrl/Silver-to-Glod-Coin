@@ -1,0 +1,34 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "yourname.silver-to-gold",
+	"name": "Silver to Gold",
+	"version": "v1.0.0",
+	"developer": "YourName",
+	"description": "Turns silver (user) coins into gold coins and counts them as gold coins.",
+	"settings": {
+		"gold-visual": {
+			"type": "bool",
+			"name": "Gold Look",
+			"description": "Show silver coins with the gold coin sprite inside levels.",
+			"default": true
+		},
+		"gold-count": {
+			"type": "bool",
+			"name": "Count as Gold Coins",
+			"description": "When you complete an online level, every silver coin you collected is added once to your <cy>gold (secret) coin</c> stat.",
+			"default": true
+		},
+		"gold-notify": {
+			"type": "bool",
+			"name": "Show Notification",
+			"description": "Show a small popup when gold coins are added.",
+			"default": true
+		}
+	}
+}
